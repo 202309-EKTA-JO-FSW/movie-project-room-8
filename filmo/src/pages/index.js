@@ -1,6 +1,5 @@
+import Image from "next/image"
 import { Inter } from "next/font/google"
-
-// import Card from "@component/components/Card/Card"
 
 const inter = Inter({ subsets: ["latin"] })
 
